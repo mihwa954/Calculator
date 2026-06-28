@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #003049;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator{
+    width: 287px;
+    border: 1px solid #002455;
+    background-color: #ECEFCA;
+    padding: 5px;
+}
+
+.calculator form{
+    display: grid;
+    /*계산기는 4열이고 버튼이 가로세로65px*/
+    grid-template-columns: repeat(4,65px);
+    /*행의 높이*/
+    grid-auto-rows: 65px;
+    grid-gap:5px;
+}
+
+.calculator form input{
+    border: 1px solid #003049;
+    cursor: pointer;
+    font-size: 25px;
+}
+
+.calculator form input:hover{
+    box-shadow: 1px 1px 2px #003049 ;
+}
+
+.calculator form .clear{
+    background-color: #6A7E3F;
+}
+
+.calculator form .operator{
+    background-color: #BBCB64;
+}
+
+.calculator form .dot{
+    background-color: #4C5C2D;
+}
+
+.calculator form input[type='text']{
+    /*4칸을 차지해라(사용자가 입력한 값이보여지는 input)*/
+    grid-column: span 4;
+    text-align: right;
+    padding: 0 10px;
+}
+
+.calculator form .clear{
+    grid-column: span 3;
+}
+
+.calculator form .result{
+    grid-column: span 2;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="./main.js" defer></script>
+    <title>Calculator</title>
+</head>
+<body>
+    <!--계산기 만들기
+    숫자들을 다 클릭 할 수 있는 요소라서 input이나 button태그를 쓰는게 좋겠다-->
+    <!--계산기의 숫자들은 다 클릭을 할 수 있어서 button이 좋겠지만 사용자가 누르면 그대로 계산기에 입력되는 것 처럼 사용자와 상호작용을 하는 의미가 더 강하기 때문에 button보다는 상호작용의미가 더 강력한 input태그를 사용하는 게 더 좋겠다-->
+ <div class="calculator">
+    <form name="forms">
+        <!--계산기의 요소를 하나씩 보자-->
+        <!--계산기에서 사용자가 입력하면 나타나는 숫자판?은 input(type="text"로 만들면 좋겠다)-->
+        <!--사용자가 입력하는 버튼은 input type="button"으로 사용하면 좋을 거 같다-->
+
+        <!--type요소가 text-->
+        <input type="text" name="output" readonly>
+        <!--readonly type text는 사용자가 보여지는 곳이다. input태그 이기 때문에 사용자가 키보드로 입력을 하면 글자가 입력되기 때문에 readonly속성을 넣어서 막아준다-->
+       
+            <!--type요소가 button-->
+            <input type="button" class="clear" value="C" onclick="document.forms.output.value=''">
+
+            <input type="button" class="operator" value="/" onclick="document.forms.output.value+='/'">
+            <input type="button" value="1" onclick="document.forms.output.value+='1'">
+            <input type="button" value="2" onclick="document.forms.output.value+='2'">
+            <input type="button" value="3" onclick="document.forms.output.value+='3'">
+            <input type="button" class="operator" value="*" onclick="document.forms.output.value+='*'">
+            <input type="button" value="4" onclick="document.forms.output.value+='4'">
+            <input type="button" value="5" onclick="document.forms.output.value+='5'">
+            <input type="button" value="6" onclick="document.forms.output.value+='6'">
+            <input type="button" class="operator"  value="+" onclick="document.forms.output.value+='+'">
+            <input type="button" value="7" onclick="document.forms.output.value+='7'">
+            <input type="button" value="8" onclick="document.forms.output.value+='8'">
+            <input type="button" value="9" onclick="document.forms.output.value+='9'">
+            <input type="button" class="operator" value="-" onclick="document.forms.output.value+='-'">
+            <input type="button" class="dot" value="." onclick="document.forms.output.value+='.'">
+            <input type="button" value="0" onclick="document.forms.output.value+='0'">
+
+            <input type="button" class="operator result" value="=" onclick="document.forms.output.value=eval(document.forms.output.value)">
+        
+    </form>
+</div> 
+
+    
+</body>
+</html>
